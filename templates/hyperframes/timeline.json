@@ -1,0 +1,360 @@
+{
+  "title": "Quentin Tarantino's Two Universes (Explained in 120s)",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_min_s": 90,
+    "target_max_s": 120
+  },
+  "safe_zone": {
+    "top_px": 140,
+    "bottom_px": 340,
+    "left_px": 60,
+    "right_px": 130
+  },
+  "total_duration": 102.227,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "chapter": "",
+      "layout": "rapid_montage",
+      "clips": [
+        "clip_pf_jrs",
+        "clip_kb_bride",
+        "clip_ib_bear"
+      ],
+      "speaker": "narrator",
+      "text": "Stop calling it the Tarantino multiverse. Quentin himself admitted you're watching a movie inside a movie.",
+      "pause_after_ms": 200,
+      "sfx": [
+        "sfx_boom",
+        "sfx_whoosh"
+      ],
+      "stamp": "NOT ONE. TWO.",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 0.0,
+      "end": 6.634,
+      "spoken_duration": 6.434,
+      "duration": 6.634,
+      "vo_wav": "out/vo/s01_hook.wav",
+      "clip_paths": [
+        "assets/clips/clip_pf_jrs.mp4",
+        "assets/clips/clip_kb_bride.mp4",
+        "assets/clips/clip_ib_bear.mp4"
+      ]
+    },
+    {
+      "id": "s02_receipt_lead",
+      "chapter": "THE RECEIPT",
+      "layout": "interview_frame",
+      "clips": [
+        "reel_qt_interview"
+      ],
+      "speaker": "narrator",
+      "text": "In twenty sixteen, he spilled it on Aussie TV.",
+      "pause_after_ms": 120,
+      "sfx": [
+        "sfx_shutter"
+      ],
+      "stamp": "THE PROJECT \u2022 2016",
+      "stamp_color": "red",
+      "theory_tag": false,
+      "start": 6.634,
+      "end": 10.356,
+      "spoken_duration": 3.602,
+      "duration": 3.722,
+      "vo_wav": "out/vo/s02_receipt_lead.wav",
+      "clip_paths": [
+        "assets/clips/reel_qt_interview.mp4"
+      ]
+    },
+    {
+      "id": "s03_receipt_quote",
+      "chapter": "THE RECEIPT",
+      "layout": "interview_quote",
+      "clips": [
+        "reel_qt_interview"
+      ],
+      "speaker": "tarantino_interview",
+      "prefer_real_audio": true,
+      "text": "There's actually two separate universes. The realer-than-real universe, and the movie universe. When Reservoir Dogs or Pulp Fiction characters go to the movies, Kill Bill is what they see.",
+      "pause_after_ms": 240,
+      "sfx": [
+        "sfx_splice"
+      ],
+      "stamp": "REALER-THAN-REAL vs MOVIE-MOVIE",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 10.356,
+      "end": 22.17,
+      "spoken_duration": 11.574,
+      "duration": 11.814,
+      "vo_wav": "out/vo/s03_receipt_quote.wav",
+      "clip_paths": [
+        "assets/clips/reel_qt_interview.mp4"
+      ]
+    },
+    {
+      "id": "s04_map_intro",
+      "chapter": "THE RULES",
+      "layout": "universe_map_svg",
+      "clips": [
+        "clip_pf_bkb",
+        "clip_kb_bride"
+      ],
+      "speaker": "narrator",
+      "text": "Tier one: the realer-than-real world. Tier two: the wild popcorn flicks they buy tickets to watch. Let's connect the dots.",
+      "pause_after_ms": 180,
+      "sfx": [
+        "sfx_whoosh",
+        "sfx_boom"
+      ],
+      "stamp": "PULL THE RED STRING",
+      "stamp_color": "red",
+      "theory_tag": false,
+      "start": 22.17,
+      "end": 30.462,
+      "spoken_duration": 8.112,
+      "duration": 8.292,
+      "vo_wav": "out/vo/s04_map_intro.wav",
+      "clip_paths": [
+        "assets/clips/clip_pf_bkb.mp4",
+        "assets/clips/clip_kb_bride.mp4"
+      ]
+    },
+    {
+      "id": "s05_vega_bros",
+      "chapter": "PROOF 01",
+      "layout": "split_stack",
+      "clips": [
+        "clip_rd_blonde",
+        "clip_pf_jrs"
+      ],
+      "top_label": "RESERVOIR DOGS \u2022 VIC VEGA",
+      "bottom_label": "PULP FICTION \u2022 VINCENT VEGA",
+      "speaker": "narrator",
+      "text": "Bloodlines first. Vic Vega from Reservoir Dogs and Vincent Vega from Pulp Fiction? Literal brothers. Quentin even planned their prequel \u2014 till they stopped looking thirty.",
+      "pause_after_ms": 200,
+      "sfx": [
+        "sfx_splice",
+        "sfx_whoosh"
+      ],
+      "stamp": "VEGA BROTHERS",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 30.462,
+      "end": 41.462,
+      "spoken_duration": 10.8,
+      "duration": 11.0,
+      "vo_wav": "out/vo/s05_vega_bros.wav",
+      "clip_paths": [
+        "assets/clips/clip_rd_blonde.mp4",
+        "assets/clips/clip_pf_jrs.mp4"
+      ]
+    },
+    {
+      "id": "s06_donowitz",
+      "chapter": "PROOF 02",
+      "layout": "split_stack",
+      "clips": [
+        "clip_ib_bear",
+        "clip_tr_lee"
+      ],
+      "top_label": "INGLOURIOUS BASTERDS \u2022 DONNY",
+      "bottom_label": "TRUE ROMANCE \u2022 LEE DONOWITZ",
+      "speaker": "narrator",
+      "text": "Go deeper. The Bear Jew from Inglourious Basterds is canonically the dad of True Romance producer Lee Donowitz. Imagine Thanksgiving there.",
+      "pause_after_ms": 200,
+      "sfx": [
+        "sfx_splice"
+      ],
+      "stamp": "FATHER \u2192 SON",
+      "stamp_color": "red",
+      "theory_tag": false,
+      "start": 41.462,
+      "end": 50.159,
+      "spoken_duration": 8.497,
+      "duration": 8.697,
+      "vo_wav": "out/vo/s06_donowitz.wav",
+      "clip_paths": [
+        "assets/clips/clip_ib_bear.mp4",
+        "assets/clips/clip_tr_lee.mp4"
+      ]
+    },
+    {
+      "id": "s07_brands",
+      "chapter": "PROOF 03",
+      "layout": "split_stack",
+      "clips": [
+        "clip_pf_bkb",
+        "clip_red_apple"
+      ],
+      "top_label": "BIG KAHUNA BURGER",
+      "bottom_label": "RED APPLE CIGARETTES",
+      "speaker": "narrator",
+      "text": "And because fake brands beat ads, everyone eats Big Kahuna Burgers and smokes Red Apples \u2014 hitmen, cowboys, even sixties TV stars.",
+      "pause_after_ms": 180,
+      "sfx": [
+        "sfx_shutter",
+        "sfx_whoosh"
+      ],
+      "stamp": "FAKE BRAND EMPIRE",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 50.159,
+      "end": 59.141,
+      "spoken_duration": 8.802,
+      "duration": 8.982,
+      "vo_wav": "out/vo/s07_brands.wav",
+      "clip_paths": [
+        "assets/clips/clip_pf_bkb.mp4",
+        "assets/clips/clip_red_apple.mp4"
+      ]
+    },
+    {
+      "id": "s08_fox_force_five",
+      "chapter": "PROOF 04",
+      "layout": "split_stack",
+      "clips": [
+        "clip_pf_ff5",
+        "clip_kb_bride"
+      ],
+      "top_label": "PULP FICTION \u2022 FOX FORCE FIVE",
+      "bottom_label": "KILL BILL \u2022 DEADLY VIPERS",
+      "speaker": "narrator",
+      "text": "Now the sneaky bit. Mia Wallace pitches a failed pilot called Fox Force Five \u2014 five deadly women. Nine years later? Boom, Kill Bill. She basically pitched The Bride.",
+      "pause_after_ms": 220,
+      "sfx": [
+        "sfx_boom",
+        "sfx_splice"
+      ],
+      "stamp": "MOVIE INSIDE A MOVIE",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 59.141,
+      "end": 71.455,
+      "spoken_duration": 12.094,
+      "duration": 12.314,
+      "vo_wav": "out/vo/s08_fox_force_five.wav",
+      "clip_paths": [
+        "assets/clips/clip_pf_ff5.mp4",
+        "assets/clips/clip_kb_bride.mp4"
+      ]
+    },
+    {
+      "id": "s09_paula_schultz",
+      "chapter": "PROOF 05",
+      "layout": "split_stack",
+      "clips": [
+        "clip_kb_grave",
+        "clip_django_schultz"
+      ],
+      "top_label": "KILL BILL VOL. 2 \u2022 PAULA SCHULTZ",
+      "bottom_label": "DJANGO UNCHAINED \u2022 DR. SCHULTZ",
+      "speaker": "narrator",
+      "text": "Except once. Kill Bill buries The Bride in Paula Schultz's grave \u2014 matching Dr. King Schultz in Django Unchained. Either a wink, or Movie-Movie is writing historical fanfic.",
+      "pause_after_ms": 200,
+      "sfx": [
+        "sfx_shutter",
+        "sfx_splice"
+      ],
+      "stamp": "WAIT A SECOND\u2026",
+      "stamp_color": "red",
+      "theory_tag": false,
+      "start": 71.455,
+      "end": 83.184,
+      "spoken_duration": 11.529,
+      "duration": 11.729,
+      "vo_wav": "out/vo/s09_paula_schultz.wav",
+      "clip_paths": [
+        "assets/clips/clip_kb_grave.mp4",
+        "assets/clips/clip_django_schultz.mp4"
+      ]
+    },
+    {
+      "id": "s10_altered_history",
+      "chapter": "BONUS LAYER",
+      "layout": "split_stack",
+      "clips": [
+        "clip_ib_theater",
+        "clip_ouatih_end"
+      ],
+      "top_label": "1944 \u2022 PARIS CINEMA",
+      "bottom_label": "1969 \u2022 CIELO DRIVE",
+      "speaker": "narrator",
+      "text": "Fan-theory bonus: Hitler dies in a Paris theater in forty-four, so maybe Sharon Tate survives sixty-nine. Unconfirmed \u2014 just suspiciously neat.",
+      "pause_after_ms": 240,
+      "sfx": [
+        "sfx_whoosh"
+      ],
+      "stamp": "REWRITTEN HISTORY",
+      "stamp_color": "yellow",
+      "theory_tag": true,
+      "start": 83.184,
+      "end": 91.981,
+      "spoken_duration": 8.557,
+      "duration": 8.797,
+      "vo_wav": "out/vo/s10_altered_history.wav",
+      "clip_paths": [
+        "assets/clips/clip_ib_theater.mp4",
+        "assets/clips/clip_ouatih_end.mp4"
+      ]
+    },
+    {
+      "id": "s11_jackie_brown",
+      "chapter": "THE TWIST",
+      "layout": "single_freeze",
+      "clips": [
+        "clip_jb"
+      ],
+      "speaker": "narrator",
+      "text": "Oh, and Jackie Brown? Doesn't count \u2014 that's Elmore Leonard's world.",
+      "pause_after_ms": 180,
+      "sfx": [
+        "sfx_scratch",
+        "sfx_shutter"
+      ],
+      "stamp": "OUTLIER: ELMORE LEONARD",
+      "stamp_color": "red",
+      "theory_tag": false,
+      "start": 91.981,
+      "end": 96.912,
+      "spoken_duration": 4.751,
+      "duration": 4.931,
+      "vo_wav": "out/vo/s11_jackie_brown.wav",
+      "clip_paths": [
+        "assets/clips/clip_jb.mp4"
+      ]
+    },
+    {
+      "id": "s12_closer",
+      "chapter": "",
+      "layout": "universe_map_close",
+      "clips": [
+        "clip_pf_jrs",
+        "clip_kb_bride"
+      ],
+      "speaker": "narrator",
+      "text": "So which universe do you last five minutes in? Drop it below.",
+      "pause_after_ms": 380,
+      "sfx": [
+        "sfx_boom"
+      ],
+      "stamp": "PICK YOUR UNIVERSE",
+      "stamp_color": "yellow",
+      "theory_tag": false,
+      "start": 96.912,
+      "end": 102.227,
+      "spoken_duration": 4.935,
+      "duration": 5.315,
+      "vo_wav": "out/vo/s12_closer.wav",
+      "clip_paths": [
+        "assets/clips/clip_pf_jrs.mp4",
+        "assets/clips/clip_kb_bride.mp4"
+      ]
+    }
+  ],
+  "caption_groups": []
+}

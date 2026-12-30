@@ -1,0 +1,209 @@
+{
+  "bgm": {
+    "description": "Royalty-free retro surf / spaghetti-western rock bed",
+    "mixkit_pages": [
+      "https://mixkit.co/free-stock-music/surf/",
+      "https://mixkit.co/free-stock-music/tag/western/"
+    ],
+    "preferred_track_keywords": ["ride the waves", "surf", "western", "desert"],
+    "ytdlp_fallback_queries": [
+      "ytsearch3:royalty free retro surf rock instrumental no copyright",
+      "ytsearch3:royalty free spaghetti western guitar instrumental no copyright"
+    ],
+    "volume_under_vo": 0.14,
+    "volume_idle": 0.34
+  },
+  "clips": [
+    {
+      "clip_id": "reel_qt_interview",
+      "movie": "Quentin Tarantino — The Project (2016) / Interview",
+      "target_duration_s": 10.5,
+      "start_offset_s": 0.0,
+      "mute_audio": false,
+      "is_interview": true,
+      "framing": "interview_frame",
+      "sources": [
+        {"type": "ytdlp_search", "query": "ytsearch5:Quentin Tarantino The Project two separate universes Kill Bill"},
+        {"type": "ytdlp_search", "query": "ytsearch5:Quentin Tarantino realer than real movie universe interview"},
+        {"type": "ytdlp_search", "query": "ytsearch5:Quentin Tarantino all movies connected universe interview"},
+        {"type": "ytdlp_search", "query": "ytsearch5:Quentin Tarantino Hateful Eight interview 2016"},
+        {"type": "ytdlp_search", "query": "ytsearch3:Quentin Tarantino interview close up studio HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_rd_blonde",
+      "movie": "Reservoir Dogs (1992) — Vic Vega / Mr. Blonde",
+      "target_duration_s": 5.5,
+      "start_offset_s": 22.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=NaS3VOklbN0", "start_s": 18.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=V5xATZVXKlw", "start_s": 20.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=RKQIGvULZCI", "start_s": 35.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Reservoir Dogs Mr Blonde dance scene HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_pf_jrs",
+      "movie": "Pulp Fiction (1994) — Vincent Vega / Jack Rabbit Slims",
+      "target_duration_s": 5.5,
+      "start_offset_s": 32.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=mEXqr0jhXg0", "start_s": 25.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=Mnb_3ibUp38", "start_s": 18.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Pulp Fiction Vincent Vega dancing Jack Rabbit Slims HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_pf_bkb",
+      "movie": "Pulp Fiction (1994) — Big Kahuna Burger",
+      "target_duration_s": 5.0,
+      "start_offset_s": 12.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=Mnb_3ibUp38", "start_s": 10.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=WVpu1FkR7qg", "start_s": 12.0},
+        {"type": "getyarn", "url": "https://getyarn.io/yarn-clip/d7f681ff-8fa0-4d24-b747-f992dcc02c43"},
+        {"type": "ytdlp_search", "query": "ytsearch5:Pulp Fiction Big Kahuna Burger HD scene"}
+      ]
+    },
+    {
+      "clip_id": "clip_pf_ff5",
+      "movie": "Pulp Fiction (1994) — Fox Force Five",
+      "target_duration_s": 5.5,
+      "start_offset_s": 0.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "getyarn", "url": "https://getyarn.io/yarn-clip/6641b523-8014-4bbe-a5de-b8a56cd82c77"},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=wr70z7-4W0Y", "start_s": 15.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Pulp Fiction Mia Wallace Fox Force Five scene"},
+        {"type": "ytdlp_search", "query": "ytsearch5:Pulp Fiction Uma Thurman diner pilot scene HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_ib_bear",
+      "movie": "Inglourious Basterds (2009) — Donny 'The Bear Jew' Donowitz",
+      "target_duration_s": 5.0,
+      "start_offset_s": 14.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=Wd8wW7HUH_U", "start_s": 12.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=DYuT_Smcfhk", "start_s": 22.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=QfSjs_6MZOQ", "start_s": 10.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Inglourious Basterds Bear Jew entrance baseball bat HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_tr_lee",
+      "movie": "True Romance (1993) — Lee Donowitz",
+      "target_duration_s": 5.0,
+      "start_offset_s": 12.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=l5jup1zI7Cg", "start_s": 10.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=mecSjHnyuaw", "start_s": 15.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=_wNYNDzKpuQ", "start_s": 28.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:True Romance Lee Donowitz Saul Rubinek scene"}
+      ]
+    },
+    {
+      "clip_id": "clip_red_apple",
+      "movie": "Once Upon a Time in Hollywood (2019) — Red Apple Cigarettes",
+      "target_duration_s": 5.0,
+      "start_offset_s": 6.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=8-6tKxNHhMw", "start_s": 4.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Red Apple Cigarettes commercial Once Upon a Time in Hollywood HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_kb_bride",
+      "movie": "Kill Bill: Vol. 1 (2003) — The Bride / House of Blue Leaves",
+      "target_duration_s": 5.5,
+      "start_offset_s": 15.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=W6bT7Y-WfoY", "start_s": 12.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=fWqnZTTRkm4", "start_s": 10.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=BYbJssEDBFA", "start_s": 18.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Kill Bill Vol 1 House of Blue Leaves HD Uma Thurman"}
+      ]
+    },
+    {
+      "clip_id": "clip_kb_grave",
+      "movie": "Kill Bill: Vol. 2 (2004) — Paula Schultz Grave",
+      "target_duration_s": 5.0,
+      "start_offset_s": 8.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=JnXi3SVJXbM", "start_s": 14.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=i6kZ7dru7ZU", "start_s": 10.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Kill Bill Vol 2 Paula Schultz grave buried alive HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_django_schultz",
+      "movie": "Django Unchained (2012) — Dr. King Schultz",
+      "target_duration_s": 5.0,
+      "start_offset_s": 12.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=7_PSmN9mFPM", "start_s": 10.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=HPBZdVeut9A", "start_s": 22.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=2pQ7wjbYQuM", "start_s": 12.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Django Unchained Dr King Schultz Christoph Waltz HD scene"}
+      ]
+    },
+    {
+      "clip_id": "clip_ib_theater",
+      "movie": "Inglourious Basterds (2009) — Shosanna / Paris Cinema",
+      "target_duration_s": 5.0,
+      "start_offset_s": 20.0,
+      "mute_audio": true,
+      "framing": "split_top",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=6m5KyzSNu3s", "start_s": 18.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Inglourious Basterds Shosanna cinema fire scene HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_ouatih_end",
+      "movie": "Once Upon a Time in Hollywood (2019) — Ending",
+      "target_duration_s": 5.0,
+      "start_offset_s": 18.0,
+      "mute_audio": true,
+      "framing": "split_bottom",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=s0ukxJCYoqk", "start_s": 15.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=PCkF3kqRhTI", "start_s": 30.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Once Upon a Time in Hollywood ending flamethrower HD"}
+      ]
+    },
+    {
+      "clip_id": "clip_jb",
+      "movie": "Jackie Brown (1997) — Elmore Leonard Outlier",
+      "target_duration_s": 5.5,
+      "start_offset_s": 15.0,
+      "mute_audio": true,
+      "framing": "single_freeze",
+      "sources": [
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=6v6C3lZ9Ic0", "start_s": 14.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=pH4HX76YHi0", "start_s": 12.0},
+        {"type": "youtube", "url": "https://www.youtube.com/watch?v=egu9UilpMlk", "start_s": 10.0},
+        {"type": "ytdlp_search", "query": "ytsearch5:Jackie Brown 1997 Pam Grier HD clip"}
+      ]
+    }
+  ]
+}

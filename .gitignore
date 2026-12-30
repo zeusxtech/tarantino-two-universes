@@ -1,0 +1,14 @@
+work/
+out/
+assets/
+__pycache__/
+*.pyc
+*.mp4
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.onnx
+*.zip
+.env
+cookies.txt
