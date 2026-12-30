@@ -122,11 +122,13 @@ def build_master_audio(
     out_master: Path,
 ) -> bool:
     inputs: list[str] = ["-i", str(vo_concat)]
+    next_idx = 1
     has_bgm = bgm_wav.exists()
     bgm_idx = -1
     if has_bgm:
-        bgm_idx = len(inputs) // 2
+        bgm_idx = next_idx
         inputs.extend(["-stream_loop", "-1", "-i", str(bgm_wav)])
+        next_idx += 1
 
     sfx_events: list[tuple[int, float]] = []
     for sc in scenes_tl:
@@ -134,8 +136,9 @@ def build_master_audio(
         for offset_idx, sfx_name in enumerate(sc.get("sfx", [])):
             wav = sfx_dir / f"{sfx_name}.wav"
             if wav.exists():
-                idx = len(inputs) // 2
+                idx = next_idx
                 inputs.extend(["-i", str(wav)])
+                next_idx += 1
                 delay_ms = int(round((t0 + offset_idx * 0.25) * 1000))
                 sfx_events.append((idx, delay_ms))
 

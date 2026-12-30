@@ -64,11 +64,35 @@ def main() -> int:
     parser.add_argument("--model", default="base")
     args = parser.parse_args()
 
+    import subprocess
+    import wave
+    import numpy as np  # type: ignore
     from faster_whisper import WhisperModel  # type: ignore
 
-    print(f"Transcribing {args.audio} with Faster-Whisper ({args.model})...")
+    # Decode via ffmpeg + stdlib wave to bypass PyAV av.open() version incompatibilities on Python 3.13+
+    tmp_16k = Path(args.audio).with_suffix(".16k.wav")
+    proc = subprocess.run(
+        [
+            "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+            "-i", args.audio,
+            "-vn", "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le",
+            str(tmp_16k),
+        ],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+    if proc.returncode != 0 or not tmp_16k.exists():
+        raise RuntimeError(f"ffmpeg failed decoding {args.audio}: {proc.stderr}")
+
+    with wave.open(str(tmp_16k), "rb") as wf:
+        raw_pcm = wf.readframes(wf.getnframes())
+    audio_np = np.frombuffer(raw_pcm, dtype=np.int16).astype(np.float32) / 32768.0
+    tmp_16k.unlink(missing_ok=True)
+
+    print(f"Transcribing {args.audio} ({len(audio_np)/16000:.2f}s) with Faster-Whisper ({args.model})...")
     model = WhisperModel(args.model, compute_type="int8")
-    segments, _ = model.transcribe(args.audio, language="en", word_timestamps=True, vad_filter=False)
+    segments, _ = model.transcribe(audio_np, language="en", word_timestamps=True, vad_filter=False)
 
     words: list[dict] = []
     for seg in segments:
