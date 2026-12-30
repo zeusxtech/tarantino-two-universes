@@ -90,8 +90,8 @@ def main() -> int:
     audio_np = np.frombuffer(raw_pcm, dtype=np.int16).astype(np.float32) / 32768.0
     tmp_16k.unlink(missing_ok=True)
 
-    print(f"Transcribing {args.audio} ({len(audio_np)/16000:.2f}s) with Faster-Whisper ({args.model})...")
-    model = WhisperModel(args.model, compute_type="int8")
+    print(f"Transcribing {args.audio} ({len(audio_np)/16000:.2f}s) with Faster-Whisper ({args.model}, CPU int8)...")
+    model = WhisperModel(args.model, device="cpu", compute_type="int8")
     segments, _ = model.transcribe(audio_np, language="en", word_timestamps=True, vad_filter=False)
 
     words: list[dict] = []
