@@ -1,6 +1,6 @@
 # Tarantino's Two Universes — 120s 9:16 Video Essay Studio
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zeusxtech/tarantino-two-universes/blob/main/colab/Tarantino_Two_Universes_Studio.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zeusxtech/tarantino-two-universes/blob/setup-studio/colab/Tarantino_Two_Universes_Studio.ipynb)
 
 Fully automated, **zero-manual-upload** production kit that creates a **90–120s vertical (`1080×1920`, `30fps`)** Reels / YouTube Shorts film essay explaining **Quentin Tarantino's Two-Universe Theory** (*Realer-Than-Real* vs. *Movie-Movie*).
 
