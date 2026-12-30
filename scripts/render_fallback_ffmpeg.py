@@ -43,13 +43,11 @@ def render_scene_segment(sc: dict, out_seg: Path) -> bool:
     theory = bool(sc.get("theory_tag", False))
 
     overlays = [
-        "noise=alls=7:allf=t",
-        "vignette=PI/5",
-        f"drawbox=x=0:y=0:w=1080:h=14:color=#F5C400:t=fill",
+        "drawbox=x=0:y=0:w=1080:h=14:color=#F5C400:t=fill",
     ]
     if chapter:
         overlays.append(
-            f"drawbox=x=60:y=110:w=300:h=58:color=#D91E18:t=fill"
+            "drawbox=x=60:y=110:w=300:h=58:color=#D91E18:t=fill"
         )
         overlays.append(
             f"drawtext=text='{chapter}':fontcolor=#F4EFE6:fontsize=30:x=84:y=124"
@@ -84,7 +82,7 @@ def render_scene_segment(sc: dict, out_seg: Path) -> bool:
             "-stream_loop", "-1", "-i", str(clips[0]),
             "-stream_loop", "-1", "-i", str(clips[1]),
             "-filter_complex", fc, "-map", "[outv]", "-t", f"{dur:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(out_seg),
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", "-threads", "0", "-an", str(out_seg),
         ]
         return run(cmd)
 
@@ -100,7 +98,7 @@ def render_scene_segment(sc: dict, out_seg: Path) -> bool:
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
             "-stream_loop", "-1", "-i", str(clips[0]),
             "-filter_complex", fc, "-map", "[outv]", "-t", f"{dur:.3f}",
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(out_seg),
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", "-threads", "0", "-an", str(out_seg),
         ]
         return run(cmd)
 
@@ -108,7 +106,7 @@ def render_scene_segment(sc: dict, out_seg: Path) -> bool:
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-f", "lavfi", "-i", f"color=c=#0D0C0B:s=1080x1920:r=30:d={dur:.3f}",
         "-vf", f"{overlay_chain},format=yuv420p",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", str(out_seg),
+        "-c:v", "libx264", "-preset", "ultrafast", "-crf", "22", "-threads", "0", "-an", str(out_seg),
     ]
     return run(cmd)
 
@@ -129,14 +127,15 @@ def main() -> int:
     lines: list[str] = []
     for idx, sc in enumerate(tl["scenes"]):
         seg_path = seg_dir / f"{idx:02d}_{sc['id']}.mp4"
-        print(f"Rendering segment {idx+1}/{len(tl['scenes'])}: {sc['id']} ({sc['duration']:.2f}s)")
+        print(f"Rendering segment {idx+1}/{len(tl['scenes'])}: {sc['id']} ({sc['duration']:.2f}s)", flush=True)
         if not render_scene_segment(sc, seg_path):
-            print(f"ERROR rendering segment {sc['id']}", file=sys.stderr)
+            print(f"ERROR rendering segment {sc['id']}", file=sys.stderr, flush=True)
             return 1
         lines.append(f"file '{seg_path.resolve().as_posix()}'")
 
     concat_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
     silent = Path("out/video_silent_fallback.mp4")
+    print("Concatenating segments...", flush=True)
     if not run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-f", "concat", "-safe", "0", "-i", str(concat_file),
@@ -147,19 +146,20 @@ def main() -> int:
     ass_path = Path(args.ass)
     vf = f"ass='{ass_path.resolve().as_posix()}'" if ass_path.exists() else "null"
     out_mp4 = Path(args.out)
+    print(f"Muxing final MP4 (captions={'ON' if ass_path.exists() else 'OFF'})...", flush=True)
     ok = run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-i", str(silent),
         "-i", args.audio,
         "-vf", vf,
         "-map", "0:v", "-map", "1:a",
-        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-threads", "0", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
         "-shortest", "-movflags", "+faststart",
         str(out_mp4),
     ])
     if ok:
-        print(f"Fallback render complete -> {out_mp4}")
+        print(f"Fallback render complete -> {out_mp4}", flush=True)
     return 0 if ok else 1
 
 
